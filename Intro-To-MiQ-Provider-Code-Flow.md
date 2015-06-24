@@ -37,9 +37,14 @@ vmdb/config/event_handling.tmpl.yml
 One thing this configuration file does it to define the set of steps taken when a particular event is encountered.
 
 Steps can be configured for the following objects:
----
-src_vm, src_host, dest_vm, dest_host, ems
-first_chained_src_vm, first_chained_src_host, etc.
+* src_vm
+* src_host
+* dest_vm
+* dest_host
+* ems
+* first_chained_src_vm
+* first_chained_src_host
+* ...
 
 The possible types of steps are:
 * refresh - Perform a refresh on the specified objects
