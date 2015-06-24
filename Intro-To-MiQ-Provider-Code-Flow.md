@@ -58,8 +58,7 @@ The possible types of steps are:
 1. A user requests EMS data
 The UI Worker build an EMS event and places it on the _MiQ Event Queue_
 The _MiQ Event Queue_ event handler determines how to handle the event based on _**vmdb/config/event_handling.tmpl.yml**_
-The provider code [magically](http://littlefun.org/uploads/52309db3e691b236df7d6b76_736.jpg)
- get's the event off the _MiQ Event Queue_
+and [magically happens](http://littlefun.org/uploads/52309db3e691b236df7d6b76_736.jpg) and the RHEV provider code get's the EMS Refresh event off the _MiQ Event Queue_
 
 ```
 event =>
